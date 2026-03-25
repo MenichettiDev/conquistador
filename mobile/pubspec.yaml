@@ -1,0 +1,69 @@
+name: conquistador
+description: "Aplicación mobile de conquista geolocalizada"
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+
+  # Maps & Geolocation
+  google_maps_flutter: ^2.5.0
+  geolocator: ^9.0.2
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+
+  # State Management
+  provider: ^6.1.0
+  get: ^4.6.6
+
+  # HTTP & Networking
+  dio: ^5.3.1
+  http: ^1.1.0
+
+  # Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+
+  # Geospatial
+  turf_dart: ^0.0.13
+  geojson: ^3.0.0
+
+  # Authentication
+  jwt_decoder: ^2.0.1
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.0.0
+  dotenv: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/images/
+
+  # Fonts (opcional)
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
+  #       - asset: fonts/CustomFont-Bold.ttf
+  #         weight: 700

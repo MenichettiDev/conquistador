@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  mariadb:
+    image: mariadb:latest
+    container_name: conquistador-mariadb
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: conquistador
+      MYSQL_USER: conquistador
+      MYSQL_PASSWORD: password
+    ports:
+      - '3306:3306'
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    networks:
+      - conquistador-network
+
+  adminer:
+    image: adminer:latest
+    container_name: conquistador-adminer
+    ports:
+      - '8080:8080'
+    depends_on:
+      - mariadb
+    networks:
+      - conquistador-network
+
+volumes:
+  mariadb_data:
+
+networks:
+  conquistador-network:
+    driver: bridge
