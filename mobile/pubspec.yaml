@@ -13,7 +13,7 @@ dependencies:
 
   # UI
   cupertino_icons: ^1.0.2
-  google_fonts: ^6.1.0
+  google_fonts: ^6.0.0
 
   # Maps & Geolocation
   google_maps_flutter: ^2.5.0
@@ -22,28 +22,23 @@ dependencies:
   latlong2: ^0.9.0
 
   # State Management
-  provider: ^6.1.0
-  get: ^4.6.6
+  provider: ^6.0.0
+  get: ^4.6.0
 
   # HTTP & Networking
-  dio: ^5.3.1
+  dio: ^5.3.0
   http: ^1.1.0
 
   # Storage
-  shared_preferences: ^2.2.2
+  shared_preferences: ^2.2.0
   sqflite: ^2.3.0
 
-  # Geospatial
-  turf_dart: ^0.0.13
-  geojson: ^3.0.0
-
   # Authentication
-  jwt_decoder: ^2.0.1
+  jwt_decoder: ^2.0.0
 
   # Utils
   intl: ^0.19.0
   uuid: ^4.0.0
-  dotenv: ^4.1.0
 
 dev_dependencies:
   flutter_test:
