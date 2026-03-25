@@ -1,103 +1,99 @@
-# Dependencies
+### Dependencies ###
 node_modules/
-*.gem
-*.rbc
-.bundle
-vendor/
 Pods/
-.symlinks/
-Flutter/Flutter-Debug.xcconfig
-Flutter/Flutter-Release.xcconfig
-flutter_*.png
-GeneratedPluginRegistrant.*
+pubspec.lock
 
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-pip-wheel-metadata/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Environment
+### Environment & Configuration ###
 .env
 .env.local
 .env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+### IDE & Editor ###
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-
-# OS
+*.sublime-project
+*.sublime-workspace
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
 
-# Logs
+### Logs ###
 *.log
 npm-debug.log*
+npm-error.log*
 yarn-debug.log*
 yarn-error.log*
+.firebase/hosting.*/
 
-# Coverage
-coverage/
-.nyc_output/
+### Build & Distribution ###
+/dist
+/build
+/.next
+.firebase/
 
-# Build outputs
-dist/
-build/
-.next/
+### Backend (NestJS) ###
+backend/dist/
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/coverage/
+backend/.nyc_output/
 
-# Cache
+### Mobile (Flutter) ###
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/pubspec.lock
+mobile/.gradle/
+mobile/android/.gradle/
+mobile/android/app/debug/
+mobile/android/app/release/
+mobile/android/build/
+mobile/android/local.properties
+mobile/ios/Pods/
+mobile/ios/Podfile.lock
+mobile/macos/Pods/
+mobile/macos/Podfile.lock
+mobile/.ios/
+mobile/.macos/
+
+### Cache ###
 .eslintcache
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
+.cache/
 
-# iOS/macOS specific
-ios/Pods/
-ios/Podfile.lock
-macos/Pods/
-macos/Podfile.lock
-.ios/
-.macos/
+### OS Files ###
+.DS_Store
+Thumbs.db
+.directory
+ehthumbs.db
+Desktop.ini
 
-# Android specific
-android/.gradle/
-android/app/debug/
-android/app/release/
-android/build/
-android/local.properties
-
-# Misc
-.vscode/
+### Misc ###
+*.swp
+*.swo
+*~
+.vscode
+.idea
 .gradle/
 local.properties
-GeneratedPluginRegistrant.java
 
-# Docker
-.dockerignore
-
-# Database
+### Database ###
 *.sql
 dump.sql
+database.db
+
+### Docker ###
+.dockerignore
+
+### Node specific ###
+.npm
+.yarn
+yarn-error.log
+package-lock.json.orig
