@@ -87,6 +87,7 @@ Acceder a Adminer en: http://localhost:8080
 
 ## 📚 Documentación
 
+- [PLANIFICACION.md](PLANIFICACION.md) - Plan de trabajo por equipo (EDU, FABRI, FRAN)
 - [IDEA.md](IDEA.md) - Especificación técnica
 - [TECNOLOGIAS.md](TECNOLOGIAS.md) - Stack y herramientas
 - [CLAUDE.md](CLAUDE.md) - Instrucciones para el desarrollo
